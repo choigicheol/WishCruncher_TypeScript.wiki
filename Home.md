@@ -1,1 +1,10 @@
-Welcome to the WishCruncher_TypeScript wiki!
+## 프로젝트 소개
+
+![Vector (1)](https://user-images.githubusercontent.com/85779437/142766207-abae7f34-38a3-4037-97ad-d04630977e95.png)
+
+원하는 물건은 많은데, 정리가 안되는 당신!   
+`WishCruncher`는 내가 갖고싶은 물건들을 위시 레벨과 함께 정리해놓을 수 있을 뿐만 아니라   
+월 여유금액을 토대로 위시리스트의 물건들을 구매하는데 어느정도의 시간이 소요되는지 알 수 있습니다.   
+자신의 위시리스트 결과를 지인들과 카톡으로 공유 해 보세요!   
+
+`WishCruncher`와 함께 당신의 위시리스트를 현실로 만들어보세요!   
